@@ -1,0 +1,20 @@
+node_modules/
+dist/
+.data/
+backups/
+*.log
+crash.log
+.env
+.env.local
+.DS_Store
+.arena/
+npm-debug.log*
+qa-entry.tsx
+qa-bundle.js
+
+# runtime media uploaded through Themes & Fonts
+public/uploads/
+
+# built daemon artefact (npm run build:daemon) — attach the zip, do not commit it
+dist/downloads/
+releases/
